@@ -1,0 +1,40 @@
+body,
+div#cat_list {
+    background-color: #111;
+}
+
+input[ type="text"]:focus {
+    border-color: #72b7ff;
+}
+
+a:hover {
+    color: #72b7ff;
+}
+
+/* .search_result_doc, */
+span.search,
+#header_wrapper,
+input[ type="text"],
+div.selectable:hover {
+    background-color: #222222;
+}
+
+body,
+input[ type="text"] {
+    color: #ddd;
+}
+
+a {
+    color: #aaa;
+}
+
+.search_input,
+div#cat_list {
+    border-color: #dddddd;
+}
+
+.svgimg {
+    fill: #dddddd;
+  
+}
+
